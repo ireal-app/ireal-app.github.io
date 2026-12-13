@@ -166,6 +166,8 @@ section{scroll-margin-top:72px}
 .friends-sec .eyebrow{letter-spacing:.02em;font-size:13px}
 .friends{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px;margin-top:44px}
 @media(min-width:880px){.friends{grid-template-columns:repeat(3,1fr);gap:28px 24px}}
+.friends-note{text-align:center;color:var(--muted);font-size:14px;font-weight:600;margin:24px auto 0}
+@media(min-width:880px){.friends-note{font-size:15px;margin-top:32px}}
 .friend{border:2.5px solid var(--ink);border-radius:26px;box-shadow:0 5px 0 var(--ink);padding:14px 12px 18px;text-align:center}
 @media(min-width:880px){.friend{padding:20px 22px 26px}}
 .friend:nth-child(1){background:var(--lime);transform:rotate(-1.4deg)}
@@ -492,6 +494,7 @@ section{scroll-margin-top:72px}
         </div>
       </article>
     </div>
+    <p class="friends-note"><span aria-hidden="true">✏️</span> 이름은 내가 원하는 대로 바꿀 수 있어요.</p>
   </div>
 </section>
 
